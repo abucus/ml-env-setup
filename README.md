@@ -29,6 +29,12 @@ jupyter lab --no-browser
 
 Keep the environment and active code on the Ubuntu filesystem. You can store archived data on a mounted drive such as `/mnt/d`. Set `UV_CACHE_DIR` or `HF_HOME` before running the relevant command to change its cache location. uv can use hard links when its cache and `.venv` are on the same filesystem.
 
+## AutoGluon Tabular
+
+For tabular baselines, run `bash autogluon/setup.sh` from the repository root. It installs AutoGluon Tabular with CatBoost and LightGBM into `autogluon/.venv` using its own lockfile. It also registers the **AutoGluon Tabular** Jupyter kernel for your user.
+
+Start JupyterLab as usual from your project directory and select **AutoGluon Tabular** for the notebook. For scripts, use `autogluon/.venv/bin/python` from this repository or activate that environment first. To update its dependencies, run `bash autogluon/setup.sh lock`, then `bash autogluon/setup.sh`.
+
 ## Updating and reproducing the environment
 
 | File | Purpose |

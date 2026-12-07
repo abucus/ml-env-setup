@@ -1,0 +1,13 @@
+[project]
+name = "wsl-autogluon-tabular"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "autogluon.tabular[catboost,lightgbm]==1.5.0",
+    "ipykernel",
+]
+
+[tool.uv]
+package = false
+required-version = "==0.13.9"
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
